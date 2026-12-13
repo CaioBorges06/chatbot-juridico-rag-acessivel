@@ -1,4 +1,4 @@
-# Assistente Jurídico — Entenda seus Direitos
+# Chatbot Jurídico RAG Acessível: código-fonte
 
 Protótipo de assistente virtual jurídico desenvolvido como parte do Trabalho de Conclusão de Curso **“O uso da Inteligência Artificial no acesso à informação jurídica para mulheres vítimas de violência contra a mulher no Brasil”**, do curso de Sistemas de Informação da Instituição Toledo de Ensino (ITE).
 
