@@ -80,8 +80,6 @@ O trabalho relata maior consistência nos critérios de adequação e continuida
 
 Este repositório tem a finalidade de permitir a consulta ao código-fonte relacionado ao protótipo descrito no TCC. **A versão de referência do código é aquela que serviu de base para o desenvolvimento, os testes e a análise apresentados no trabalho acadêmico.** O repositório pode receber correções ou atualizações depois da conclusão do TCC; consequentemente, a versão disponível em uma data posterior pode não reproduzir exatamente o ambiente, as dependências, as fontes carregadas ou os resultados obtidos durante a pesquisa.
 
-Para manter a rastreabilidade acadêmica, recomenda-se identificar uma versão específica do repositório (por exemplo, uma *tag* ou *release* denominada `versao-tcc`) e registrar no trabalho o endereço permanente dessa versão ou o identificador do commit correspondente. Se ainda não houver uma versão marcada, não afirme que o estado mais recente do repositório é necessariamente o mesmo que foi avaliado.
-
 ## Autoria e contexto acadêmico
 
 - **Autor do trabalho:** Caio Felipe Borges Brisola.
