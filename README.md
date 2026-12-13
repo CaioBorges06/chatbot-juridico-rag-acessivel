@@ -21,7 +21,6 @@ O sistema tem finalidade **informativa e experimental**. Não presta consultoria
 - **Requests** — obtenção das páginas legislativas.
 - **BeautifulSoup** — extração e limpeza do conteúdo HTML.
 - **Gradio** — interface web em formato de chat.
-- **CSS** — personalização visual da interface.
 
 ## Base legislativa
 
