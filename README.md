@@ -46,47 +46,12 @@ O protótipo organiza o processamento em duas etapas principais:
 
 O código também contém uma função de diagnóstico que permite observar os trechos recuperados antes da geração da resposta.
 
-## Estrutura do repositório
-
-A estrutura pode variar conforme os arquivos efetivamente adicionados ao repositório. No mínimo, recomenda-se disponibilizar:
-
-```text
-.
-├── README.md
-└── codigo_apendice_tcc_revisado.py
-```
-
-Se o código for mantido em um notebook do Google Colab, o arquivo `.ipynb` também poderá ser incluído como material complementar. Identifique claramente qual arquivo e qual versão correspondem à implementação utilizada no TCC.
-
-## Configuração e execução
-
-### Requisitos
-
-- Python 3.
-- Conexão com a internet.
-- Chave de API válida para o serviço Google Gemini.
-
-### Dependências
-
-Instale as bibliotecas utilizadas pelo código:
-
-```bash
-pip install google-genai gradio beautifulsoup4 requests scikit-learn
-```
 
 ### Chave de API
 
 O código procura a chave no ambiente por meio da variável `CHAVE_4`. No Google Colab, também tenta recuperá-la dos Segredos do ambiente com esse mesmo nome.
 
 **Não coloque sua chave de API diretamente no código, no README ou em arquivos enviados ao GitHub.** Configure-a como variável de ambiente ou como segredo privado do ambiente de execução.
-
-### Execução
-
-Depois de configurar as dependências e a chave, execute o arquivo Python em um ambiente com acesso à internet:
-
-```bash
-python codigo_apendice_tcc_revisado.py
-```
 
 No Google Colab, carregue o código em uma célula ou notebook, configure o segredo `CHAVE_4` e execute as células na ordem. A aplicação utiliza o Gradio para disponibilizar a interface. A configuração atual do código solicita a criação de um link compartilhável do Gradio (`share=True`); tenha cuidado ao divulgar esse link e encerre a execução quando não precisar mais dele.
 
@@ -116,14 +81,6 @@ O trabalho relata maior consistência nos critérios de adequação e continuida
 Este repositório tem a finalidade de permitir a consulta ao código-fonte relacionado ao protótipo descrito no TCC. **A versão de referência do código é aquela que serviu de base para o desenvolvimento, os testes e a análise apresentados no trabalho acadêmico.** O repositório pode receber correções ou atualizações depois da conclusão do TCC; consequentemente, a versão disponível em uma data posterior pode não reproduzir exatamente o ambiente, as dependências, as fontes carregadas ou os resultados obtidos durante a pesquisa.
 
 Para manter a rastreabilidade acadêmica, recomenda-se identificar uma versão específica do repositório (por exemplo, uma *tag* ou *release* denominada `versao-tcc`) e registrar no trabalho o endereço permanente dessa versão ou o identificador do commit correspondente. Se ainda não houver uma versão marcada, não afirme que o estado mais recente do repositório é necessariamente o mesmo que foi avaliado.
-
-## Citação e referência acadêmica
-
-Ao mencionar o código no TCC, indique que ele está disponível neste repositório e informe o endereço da versão de referência. Um modelo a preencher:
-
-> BRISOLA, Caio Felipe Borges. **Assistente Jurídico — Entenda seus Direitos: código-fonte do protótipo**. GitHub, [ano da versão]. Disponível em: [URL permanente do repositório ou da versão]. Acesso em: [dia mês ano].
-
-Ajuste a referência às orientações do manual de trabalhos acadêmicos da instituição e aos dados efetivos da publicação no GitHub.
 
 ## Autoria e contexto acadêmico
 
